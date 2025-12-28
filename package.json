@@ -1,0 +1,23 @@
+{
+  "name": "electron-desktop",
+  "version": "1.0.0",
+  "description": "Electron wrapper for Next.js app",
+  "main": "electron/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.zef.desktop",
+    "productName": "Zef Academy App",
+    "win": {
+      "target": "nsis",
+      "icon": "electron/assets/zef-acemy-hero.ico"
+    }
+  }
+}
